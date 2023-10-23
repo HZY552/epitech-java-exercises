@@ -1,4 +1,3 @@
-package ex_02;
 
 public class Ex02 {
 
