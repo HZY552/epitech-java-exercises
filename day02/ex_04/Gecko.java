@@ -1,3 +1,4 @@
+
 public class Gecko {
     private static String str = "Hello";
     private final String name;
@@ -5,6 +6,11 @@ public class Gecko {
 
     public Gecko(){
         this.name = "Unknown";
+        this.age = -1;
+    }
+
+    public Gecko(String name_input){
+        this.name = name_input;
         this.age = -1;
     }
 
