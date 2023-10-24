@@ -6,13 +6,11 @@ public class Gecko {
     public Gecko(){
         this.name = "Unknown";
         this.age = -1;
-        System.out.println(str + "!");
     }
 
     public Gecko(String name_input, int age){
         this.name = name_input;
         this.age = age;
-        System.out.println(str + " " + this.name + "!");
     }
 
     public String getName(){
