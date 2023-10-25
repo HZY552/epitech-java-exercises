@@ -1,4 +1,3 @@
-
 public class Gecko {
 
     private String str = "Hello!";
