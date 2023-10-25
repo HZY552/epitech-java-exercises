@@ -127,6 +127,7 @@ public class Gecko {
                 System.out.println("Oh! That's too bad, another time then!");
             }else{
                 System.out.println("Not today!");
+                System.out.println("Not today!");
             }
         }else if (obj instanceof Snake) {
             Snake snake = (Snake) obj;
