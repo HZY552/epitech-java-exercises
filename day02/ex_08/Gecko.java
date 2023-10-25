@@ -110,4 +110,28 @@ public class Gecko {
             System.out.println("Heyyy I'm too sleepy, better take a nap!");
         }
     }
+
+    public void fraternize(Object obj){
+        if (obj instanceof Gecko){
+            if (getEnergy() >= 30 && ((Gecko) obj).getEnergy() >= 30){
+                System.out.println("I'm going to drink with " + ((Gecko) obj).name);
+                setEnergy(getEnergy() - 30);
+                ((Gecko) obj).setEnergy(((Gecko) obj).getEnergy() - 30);
+            } else if (getEnergy() < 30 && ((Gecko) obj).getEnergy() >= 30) {
+                System.out.println("Sorry " + ((Gecko) obj).name + ", I'm too tired to go out tonight.");
+            }else if (getEnergy() >= 30 && ((Gecko) obj).getEnergy() < 30){
+                System.out.println("Oh! That's too bad, another time then!");
+            }else{
+                System.out.println("Not today!");
+            }
+        }else if (obj instanceof Snake) {
+            Snake snake = (Snake) obj;
+            if (this.energy >= 10) {
+                System.out.println("LET'S RUN AWAY!!!");
+                this.energy = 0;
+            } else {
+                System.out.println("...");
+            }
+        }
+    }
 }
