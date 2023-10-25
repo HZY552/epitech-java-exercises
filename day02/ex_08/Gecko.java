@@ -1,5 +1,4 @@
 
-
 public class Gecko {
     private static String str = "Hello";
     private final String name;
@@ -115,6 +114,7 @@ public class Gecko {
         if (obj instanceof Gecko){
             if (getEnergy()>=30 && ((Gecko) obj).getEnergy()>30){
                 setEnergy(getEnergy()-30);
+                ((Gecko) obj).setEnergy(((Gecko) obj).getEnergy() - 30);
                 System.out.println("I'm going to drink with "+ ((Gecko) obj).getName()+"!" );
                 System.out.println("I'm going to drink with "+getName()+"!");
             }
