@@ -24,6 +24,6 @@ public class Astronaut {
     }
 
     public int getSnacks(){
-        return
+        return snacks;
     }
 }
