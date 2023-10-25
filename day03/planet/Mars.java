@@ -11,7 +11,6 @@ public class Mars {
         nbr++;
     }
 
-
     public int getId(){return this.id;}
     public String getLandingSite(){
         return landingSite;
