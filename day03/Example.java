@@ -1,14 +1,13 @@
-import ex_01.Mars;
+import chocolate.*;
+import planet.*;
 
 public class Example {
 
     public static void main(String[] args){
-        Mars rocks = new Mars();
-        Mars lite  = new Mars();
-        Mars snack = new Mars();
+        chocolate.Mars snack = new chocolate.Mars();
+        planet.Mars rock = new planet.Mars("Viking 1");
 
-        System.out.println(rocks.getId());
-        System.out.println(lite.getId());
         System.out.println(snack.getId());
+        System.out.println(rock.getLandingSite());
     }
 }

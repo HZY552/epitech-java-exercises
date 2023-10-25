@@ -1,4 +1,3 @@
-
 public class Mars {
     private static int nbr = 0;
     private int id;
