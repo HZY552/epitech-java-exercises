@@ -1,4 +1,3 @@
-package ex_08;
 
 public class Gecko {
     private static String str = "Hello";
