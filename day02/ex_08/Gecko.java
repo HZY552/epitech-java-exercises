@@ -1,4 +1,5 @@
 
+
 public class Gecko {
     private static String str = "Hello";
     private final String name;
@@ -112,13 +113,17 @@ public class Gecko {
 
     public void fraternize(Object obj){
         if (obj instanceof Gecko){
-            if (getEnergy() >= 30 && ((Gecko) obj).getEnergy() >= 30){
-                System.out.println("I'm going to drink with " + ((Gecko) obj).name);
-                setEnergy(getEnergy() - 30);
-                ((Gecko) obj).setEnergy(((Gecko) obj).getEnergy() - 30);
-            } else if (getEnergy() < 30 && ((Gecko) obj).getEnergy() >= 30) {
-                System.out.println("Sorry " + ((Gecko) obj).name + ", I'm too tired to go out tonight.");
-            }else if (getEnergy() >= 30 && ((Gecko) obj).getEnergy() < 30){
+            if (getEnergy()>=30 && ((Gecko) obj).getEnergy()>30){
+                setEnergy(getEnergy()-30);
+                System.out.println("I'm going to drink with "+ ((Gecko) obj).getName()+"!" );
+                System.out.println("I'm going to drink with "+getName()+"!");
+            }
+            else if (getEnergy()<30 && ((Gecko) obj).getEnergy()>30){
+                System.out.println("Sorry "+ ((Gecko) obj).getName()+", I'm too tired to go out tonight.");
+                System.out.println("Oh! That's too bad, another time then!");
+            }
+            else if(((Gecko) obj).getEnergy()<30 && getEnergy()>30){
+                System.out.println("Sorry "+getName()+", I'm too tired to go out tonight.");
                 System.out.println("Oh! That's too bad, another time then!");
             }else{
                 System.out.println("Not today!");
