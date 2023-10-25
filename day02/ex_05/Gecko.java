@@ -33,11 +33,11 @@ public class Gecko {
     public void status(){
         switch (this.age){
             case 0:
-                System.out.println("Unborn Gecko \n");
+                System.out.println("Unborn Gecko");
                 break;
             case 1:
             case 2:
-                System.out.println("Baby Gecko \n");
+                System.out.println("Baby Gecko");
                 break;
             case 3:
             case 4:
@@ -47,15 +47,15 @@ public class Gecko {
             case 8:
             case 9:
             case 10:
-                System.out.println("Adult Gecko \n");
+                System.out.println("Adult Gecko");
                 break;
             case 11:
             case 12:
             case 13:
-                System.out.println("Old Gecko \n");
+                System.out.println("Old Gecko");
                 break;
             default:
-                System.out.println("Impossible Gecko \n");
+                System.out.println("Impossible Gecko");
                 break;
         }
     }

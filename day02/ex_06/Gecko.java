@@ -34,11 +34,11 @@ public class Gecko {
     public void status(){
         switch (this.age){
             case 0:
-                System.out.println("Unborn Gecko \n");
+                System.out.println("Unborn Gecko");
                 break;
             case 1:
             case 2:
-                System.out.println("Baby Gecko \n");
+                System.out.println("Baby Gecko");
                 break;
             case 3:
             case 4:
@@ -48,15 +48,15 @@ public class Gecko {
             case 8:
             case 9:
             case 10:
-                System.out.println("Adult Gecko \n");
+                System.out.println("Adult Gecko");
                 break;
             case 11:
             case 12:
             case 13:
-                System.out.println("Old Gecko \n");
+                System.out.println("Old Gecko");
                 break;
             default:
-                System.out.println("Impossible Gecko \n");
+                System.out.println("Impossible Gecko");
                 break;
         }
     }
@@ -78,17 +78,17 @@ public class Gecko {
 
     public void eat(String input_eat){
         if (input_eat.equals("Meat")){
-            System.out.println("Yummy! \n");
+            System.out.println("Yummy!");
             if (this.energy < 100){
                 this.energy += 10;
             }
         } else if (input_eat.equals("Vegetable")) {
-            System.out.println("Erk! \n");
+            System.out.println("Erk!");
             if (this.energy > 0){
                 this.energy -= 10;
             }
         }else {
-            System.out.println("I can't eat this! \n");
+            System.out.println("I can't eat this!");
         }
     }
 
