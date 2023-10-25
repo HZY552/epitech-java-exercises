@@ -60,18 +60,12 @@ public class Gecko {
         }
     }
 
-    public void hello(Object user_input){
-        if (user_input instanceof String){
-            System.out.println("Hello " + user_input + ", I'm " + this.name + "!");
-        }
-
-        if(user_input instanceof Integer){
-            int i = 0;
-            int nbr = (Integer) user_input;
-            while (i < nbr){
-                System.out.println("Hello, I'm " + this.name + "!");
-                i++;
-            }
+    public void hello(String user_input){
+        System.out.println("Hello "+user_input+", I'm "+ getName()+"!");
+    }
+    public void hello(int nbr){
+        for (int i = 0; i < nbr ; i++){
+            System.out.println("Hello, I'm "+ getName()+"!");
         }
     }
 }
