@@ -76,19 +76,12 @@ public class Gecko {
         }
     }
 
-    public void eat(String input_eat){
-        if (input_eat.equals("Meat")){
-            System.out.println("Yummy!");
-            if (this.energy < 100){
-                this.energy += 10;
-            }
-        } else if (input_eat.equals("Vegetable")) {
-            System.out.println("Erk!");
-            if (this.energy > 0){
-                this.energy -= 10;
-            }
-        }else {
-            System.out.println("I can't eat this!");
+    public void hello(String user_input){
+        System.out.println("Hello "+user_input+", I'm "+ getName()+"!");
+    }
+    public void hello(int nbr){
+        for (int i = 0; i < nbr ; i++){
+            System.out.println("Hello, I'm "+ getName()+"!");
         }
     }
 
