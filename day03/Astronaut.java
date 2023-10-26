@@ -32,21 +32,24 @@ public class Astronaut {
 
     public void doActions(){
         System.out.println(name+": Nothing to do.");
+        if (destination == null){
+            System.out.println(name+": I may have done nothing, but I have "+getSnacks()+" Mars to eat at least!");
+        }
     }
 
     public void doActions(Object obj){
         if (obj instanceof planet.Mars){
             destination = ((Mars) obj).getLandingSite();
-            if (destination == null){
-                snacks += 1;
-                System.out.println(name+": I may have done nothing, but I have "+snacks+" Mars to eat at least!");
-            }else{
-                System.out.println(name+": Started a mission!");
-            }
+            System.out.println(name+": Started a mission!");
         }
 
         if (obj instanceof chocolate.Mars){
+            snacks += 1;
             System.out.println(name+": Thanks for this mars number " + ((chocolate.Mars) obj).getId());
+        }
+
+        if (destination == null){
+            System.out.println(name+": I may have done nothing, but I have "+getSnacks()+" Mars to eat at least!");
         }
     }
 }
