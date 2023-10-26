@@ -1,9 +1,14 @@
 public class Example {
 
     public static void main(String[] args) {
-        Cat isidore = new Cat("Isidore", "orange");
+        Canary titi = new Canary("Titi");
+        Shark willy = new Shark("Willy"); //Yes Willy is a shark here !
 
-        System.out.println(isidore.getName() + " has " + isidore.getLegs() + " legs and is a " + isidore.getType() + ".");
-        isidore.meow();
+        willy.status();
+        willy.smellBlood(true);
+        willy.status();
+
+        titi.layEgg();
+        System.out.println(titi.getEggsCount());
     }
 }
