@@ -4,7 +4,7 @@ import planet.Mars;
 
 public class Phobos {
 
-    private Mars planet_mars;
+    private Mars mars;
     private String landingSite;
 
     public Phobos(String str){
@@ -14,12 +14,12 @@ public class Phobos {
 
     public Phobos(Mars mars,String str){
         System.out.println("Phobos placed in orbit.");
-        planet_mars = mars;
+        this.mars = mars;
         landingSite = str;
     }
 
     public Mars getMars() {
-        return planet_mars;
+        return mars;
     }
 
     public String getLandingSite(){
