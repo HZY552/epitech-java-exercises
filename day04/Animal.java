@@ -18,12 +18,12 @@ public class Animal {
         System.out.println("My name is " + name + " and I am a " + getTypeAsString() + "!");
     }
 
-    public int getNumberOfAnimals(){
+    public static int getNumberOfAnimals(){
         System.out.println("There are currently "+numberOfAnimals+" animals in our world.");
         return numberOfAnimals;
     }
 
-    public int getNumberOfMammals(){
+    public static int getNumberOfMammals(){
         if (numberOfMammals >1){
             System.out.println("There are currently "+numberOfMammals+" mammals in our world..");
         }else{
@@ -33,7 +33,7 @@ public class Animal {
         return numberOfMammals;
     }
 
-    public int getNumberOfFish(){
+    public static int getNumberOfFish(){
         if (numberOfFish >1){
             System.out.println("There are currently "+numberOfFish+" fish in our world..");
         }else{
@@ -42,7 +42,7 @@ public class Animal {
         return numberOfFish;
     }
 
-    public int getNumberOfBirds(){
+    public static int getNumberOfBirds(){
         if (numberOfFish >1){
             System.out.println("There are currently "+numberOfBirds+" birds in our world..");
         }else{
