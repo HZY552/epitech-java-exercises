@@ -4,14 +4,52 @@ public class Animal {
     protected String name;
     protected int legs;
     protected Type type;
+    private static int numberOfAnimals;
+    private static int numberOfMammals;
+    private static int numberOfFish;
+    private static int numberOfBirds;
 
     protected Animal(String name, int legs, Type type) {
         this.name = name;
         this.legs = legs;
         this.type = type;
+        numberOfAnimals++;
+        addTypeCount();
         System.out.println("My name is " + name + " and I am a " + getTypeAsString() + "!");
     }
 
+    public int getNumberOfAnimals(){
+        System.out.println("There are currently "+numberOfAnimals+" animals in our world.");
+        return numberOfAnimals;
+    }
+
+    public int getNumberOfMammals(){
+        if (numberOfMammals >1){
+            System.out.println("There are currently "+numberOfMammals+" mammals in our world..");
+        }else{
+            System.out.println("There is currently "+numberOfMammals+" mammal in our world..");
+        }
+
+        return numberOfMammals;
+    }
+
+    public int getNumberOfFish(){
+        if (numberOfFish >1){
+            System.out.println("There are currently "+numberOfFish+" fish in our world..");
+        }else{
+            System.out.println("There is currently "+numberOfFish+" fish in our world..");
+        }
+        return numberOfFish;
+    }
+
+    public int getNumberOfBirds(){
+        if (numberOfFish >1){
+            System.out.println("There are currently "+numberOfBirds+" birds in our world..");
+        }else{
+            System.out.println("There is currently "+numberOfBirds+" bird in our world..");
+        }
+        return numberOfBirds;
+    }
     public String getName() {
         return name;
     }
@@ -34,6 +72,22 @@ public class Animal {
                 return "bird";
             default:
                 return "unknown";
+        }
+    }
+
+    public void addTypeCount(){
+        switch (type){
+            case MAMMAL:
+                numberOfMammals++;
+                break;
+            case FISH:
+                numberOfFish++;
+                break;
+            case BIRD:
+                numberOfBirds++;
+                break;
+            default:
+                break;
         }
     }
 
