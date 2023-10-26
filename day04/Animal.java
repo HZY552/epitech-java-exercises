@@ -19,34 +19,39 @@ public class Animal {
     }
 
     public static int getNumberOfAnimals(){
-        System.out.println("There are currently "+numberOfAnimals+" animals in our world.");
+        if (numberOfAnimals > 1){
+            System.out.println("There are currently "+numberOfAnimals+" animals in our world.");
+        }else{
+            System.out.println("There is currently "+numberOfAnimals+" animals in our world.");
+        }
+
         return numberOfAnimals;
     }
 
     public static int getNumberOfMammals(){
-        if (numberOfMammals >1){
-            System.out.println("There are currently "+numberOfMammals+" mammals in our world..");
+        if (numberOfMammals >1 || numberOfMammals == 0){
+            System.out.println("There are currently "+numberOfMammals+" mammals in our world.");
         }else{
-            System.out.println("There is currently "+numberOfMammals+" mammal in our world..");
+            System.out.println("There is currently "+numberOfMammals+" mammal in our world.");
         }
 
         return numberOfMammals;
     }
 
     public static int getNumberOfFish(){
-        if (numberOfFish >1){
-            System.out.println("There are currently "+numberOfFish+" fish in our world..");
+        if (numberOfFish >1 || numberOfFish == 0){
+            System.out.println("There are currently "+numberOfFish+" fish in our world.");
         }else{
-            System.out.println("There is currently "+numberOfFish+" fish in our world..");
+            System.out.println("There is currently "+numberOfFish+" fish in our world.");
         }
         return numberOfFish;
     }
 
     public static int getNumberOfBirds(){
-        if (numberOfFish >1){
-            System.out.println("There are currently "+numberOfBirds+" birds in our world..");
+        if (numberOfBirds >1 || numberOfBirds == 0){
+            System.out.println("There are currently "+numberOfBirds+" birds in our world.");
         }else{
-            System.out.println("There is currently "+numberOfBirds+" bird in our world..");
+            System.out.println("There is currently "+numberOfBirds+" bird in our world.");
         }
         return numberOfBirds;
     }
