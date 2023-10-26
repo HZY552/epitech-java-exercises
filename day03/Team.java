@@ -3,7 +3,7 @@ import java.util.ArrayList;
 public class Team {
 
     private String name;
-    private final ArrayList<Object> arrayTeams = new ArrayList<>();
+    private final ArrayList<Astronaut> arrayTeams = new ArrayList<>();
 
     public Team(String n){
         name = n;
@@ -36,5 +36,15 @@ public class Team {
 
     public void remove(Astronaut item){
         arrayTeams.remove(item);
+    }
+
+    public void doActions(){
+        System.out.println(getName() + ": Nothing to do.");
+    }
+
+    public void doActions(Object object){
+        for (Astronaut astronaut : arrayTeams) {
+            astronaut.doActions(object);
+        }
     }
 }
