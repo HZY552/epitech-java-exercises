@@ -5,11 +5,11 @@ public class Cat extends Animal{
         super(name,4,Type.MAMMAL);
         this.name = name;
         this.color = color;
-        System.out.println(name + " : MEEEOOWWWW.");
+        System.out.println(super.name + " : MEEEOOWWWW.");
     }
 
     public String getName(){
-        return name;
+        return this.name;
     }
 
     public void meow(){
