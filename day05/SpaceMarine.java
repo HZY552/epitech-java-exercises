@@ -28,7 +28,7 @@ abstract class SpaceMarine extends Unit{
             return false;
         }
 
-        if (this.weapon.getMelee() && !moveCloseTo(fighter)){
+        if (this.weapon.isMelee() && !moveCloseTo(fighter)){
             System.out.println(name + ": I'm too far away from " + fighter.getName() + ".");
             return false;
         }
@@ -54,7 +54,7 @@ abstract class SpaceMarine extends Unit{
 
     @Override
     public boolean moveCloseTo(Fighter fighter) {
-        if (weapon.getMelee() && weapon.getMelee()){
+        if (weapon.isMelee() && weapon.isMelee()){
             return super.moveCloseTo(fighter);
         }else{
             return false;
