@@ -1,5 +1,5 @@
 public class PowerFist extends Weapon {
-    protected PowerFist() {
+    PowerFist() {
         super("Power Fist", 8, 50, true);
     }
 

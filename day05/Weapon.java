@@ -5,7 +5,7 @@ public abstract class Weapon {
     protected int damage;
     protected boolean melee;
 
-    protected Weapon(String name,int apcost,int damage,boolean melee){
+    Weapon(String name,int apcost,int damage,boolean melee){
         this.name = name;
         this.apcost = apcost;
         this.damage = damage;

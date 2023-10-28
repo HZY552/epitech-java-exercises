@@ -1,5 +1,5 @@
 public class PlasmaRifle extends Weapon{
-    protected PlasmaRifle() {
+    PlasmaRifle() {
         super("Plasma Rifle", 5, 21, false);
     }
 
