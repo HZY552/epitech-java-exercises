@@ -1,4 +1,4 @@
-public abstract class Weapon {
+abstract class Weapon {
 
     protected String name;
     protected int apcost;
