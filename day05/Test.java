@@ -1,13 +1,13 @@
 public class Test {
 
     public static void main(String[] args){
-        Weapon weapon = new Weapon("ss",14,15,true) {
-            @Override
-            public void attack() {
-                System.out.println("attack");
-            }
-        };
+        PowerFist powerFist = new PowerFist();
 
-        weapon.attack();
+        powerFist.attack();
+        System.out.println(powerFist.getDamage());
+
+        PlasmaRifle plasmaRifle = new PlasmaRifle();
+        plasmaRifle.attack();
+        System.out.println(powerFist.getDamage());
     }
 }
