@@ -40,6 +40,6 @@ public abstract class Character {
     }
 
     public void attack(String weapon) {
-        System.out.println(name + ": Rrrrrrrrr.... " + weapon);
+        System.out.println(name + ": Rrrrrrrrr.... ");
     }
 }
