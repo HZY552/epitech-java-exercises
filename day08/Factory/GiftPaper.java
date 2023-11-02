@@ -1,15 +1,15 @@
 package Factory;
 
 public class GiftPaper {
-    protected Toy toy;
+    protected Toy gift;
 
     public void wrap(Toy set_toy){
-        this.toy = set_toy;
+        this.gift = set_toy;
     }
 
     public Toy unwrap(){
-        Toy unwrappedToy = this.toy;
-        this.toy = null;
+        Toy unwrappedToy = this.gift;
+        this.gift = null;
         return unwrappedToy;
     }
 
