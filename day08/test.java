@@ -1,5 +1,6 @@
 import Composite.SentenceComposite;
 import Composite.Word;
+import Decorator.*;
 import Factory.Factory;
 import Factory.Toy;
 import Factory.NoSuchToyException;
@@ -13,11 +14,17 @@ import java.util.List;
 public class test {
 
     public static void main(String[] args) throws NoSuchToyException {
-        Order order = new Order () ;
-        Customer customer = new Customer () ;
-        order . addObserver ( customer ) ;
-        order . setData ("123.5326,237.9277", "6W 40 th Street, New York", 10) ;
-        order . notifyObservers () ;
+        Warrior albert = new BasicWarrior () ;
+        System . out . println (" Albert has " + albert . getHp () + " health points .");
+        albert = new Shield( albert ) ;
+        System . out . println (" Albert has " + albert . getHp () + " health points .");
+        Warrior georges = new KingWarrior () ;
+        System . out . println (" Georges has " + georges . getHp () + " health points and can hit " +
+                georges . getDmg () + " damages .") ;
+        georges = new FireSword ( georges ) ;
+        georges = new Shield ( georges ) ;
+        System . out . println (" Georges has " + georges . getHp () + " health points .") ;
+        System . out . println (" Georges can hit " + georges . getDmg () + " damages .") ;
     }
 
 

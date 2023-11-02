@@ -3,8 +3,7 @@ package Observer;
 public class Customer implements Observer{
     @Override
     public void update(Observable observable) {
-        if (observable instanceof Order){
-            Order order = (Order) observable;
+        if (observable instanceof Order order){
             System.out.println("Position ("
                     + order.getPosition() +"), "
                     + order.getTimeBeforeArrival()

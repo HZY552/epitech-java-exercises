@@ -35,7 +35,7 @@ public class Elf {
 
     public GiftPaper pack(){
         GiftPaper giftPaper = new GiftPaper();
-        if (this.toy != null && this.papers != null){
+        if (this.toy != null && this.papers != null && !this.papers.isEmpty()){
             giftPaper.wrap(this.toy);
             this.papers.remove(0);
             System.out.println("And another kid will be happy!");
