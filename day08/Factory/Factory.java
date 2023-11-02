@@ -17,7 +17,7 @@ public class Factory {
     }
 
     public List<GiftPaper> getPapers(int number){
-        List<GiftPaper> giftpapers = new ArrayList<GiftPaper>();
+        List<GiftPaper> giftpapers = new ArrayList<>();
         for(int i = 0; i < number;i++){
             giftpapers.add(new GiftPaper());
         }
