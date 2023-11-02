@@ -43,7 +43,7 @@ public class Elf {
             System.out.println("Wait... I can't pack it with my shirt.");
             return null;
         } else {
-            System.out.println("I don't have any toy, but I've some paper!");
+            System.out.println("I don't have any toy, but hey at least it's paper!");
         }
 
         return giftPaper;
