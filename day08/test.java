@@ -17,7 +17,10 @@ public class test {
         Factory factory = new Factory();
 
         Toy teddy = factory.create("teddy");
-        System.out.println(teddy.getTitle());
+        Elf elf = new Elf(factory);
+        elf.pickToy("teddy");
+        elf.pack();
+
 
     }
 
