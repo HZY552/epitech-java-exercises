@@ -5,6 +5,7 @@ import java.lang.reflect.Method;
 public class Inspector<T> {
     private Class<T> inspectedClass;
 
+
     public Inspector(){
 
     }
@@ -17,7 +18,7 @@ public class Inspector<T> {
     }
 
     public void displayInformations(){
-        System.out.println("Information of the \"" + this.inspectedClass.getTypeName() + "\"class:");
+        System.out.println("Information of the \"" + this.inspectedClass.getTypeName() + " \"class:");
         Class<?> superclass = inspectedClass.getSuperclass();
         System.out.println("Superclass: " + superclass.getTypeName());
         Method[] methods = inspectedClass.getDeclaredMethods();

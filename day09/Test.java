@@ -1,12 +1,11 @@
-import java.lang.reflect.InvocationTargetException;
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
 
-public class Test {
-
-
-    public static void main(String[] args) throws InvocationTargetException, NoSuchMethodException, InstantiationException, IllegalAccessException {
-        Inspector<Integer> inspector = new Inspector<Integer>(Integer.class);
-        inspector.displayInformations();
-        Inspector<Inspector> inspector1 = new Inspector<>(Inspector.class);
-        System.out.println("Created instance: " + inspector1.createInstance());
-    }
+@Retention(RetentionPolicy.RUNTIME)
+@Target(ElementType.METHOD)
+public @interface Test {
+    String name();
+    boolean enabled() default true;
 }
