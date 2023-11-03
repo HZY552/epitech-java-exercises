@@ -6,13 +6,13 @@ import java.util.List;
 public class Factory {
 
     public Toy create(String string) throws NoSuchToyException {
-        switch (string.toLowerCase()){
+        switch (string){
             case "teddy":
-                return new TeddyBear("teddy");
+                return new TeddyBear();
             case "gameboy":
-                return new Gameboy("gameboy");
+                return new Gameboy();
             default:
-                throw new NoSuchToyException(string);
+                throw new NoSuchToyException("No such toy: " + string + '.');
         }
     }
 
