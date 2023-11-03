@@ -16,7 +16,7 @@ public class test {
     public static void main(String[] args) throws NoSuchToyException {
         Factory factory = new Factory();
 
-        Toy teddy = factory.create("gameboy");
+        Toy teddy = factory.create("teddy");
         System.out.println(teddy.getTitle());
 
     }

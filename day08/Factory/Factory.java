@@ -12,7 +12,7 @@ public class Factory {
             case "gameboy":
                 return new Gameboy();
             default:
-                throw new NoSuchToyException("No such toy: " + string + '.');
+                throw new NoSuchToyException(string);
         }
     }
 
