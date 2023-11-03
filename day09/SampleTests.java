@@ -1,6 +1,10 @@
 public class SampleTests {
 
     @Test(name = "Test Addition", enabled = true)
+    @Before()
+    @BeforeClass()
+    @After()
+    @AfterClass()
     public void testAddition() {
         System.out.println("Inside testAddition");
         // Your test logic here
