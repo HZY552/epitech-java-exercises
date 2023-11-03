@@ -3,7 +3,6 @@ import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 
 public class Inspector<T> {
-
     private Class<T> inspectedClass;
 
     public Inspector(){
@@ -13,13 +12,8 @@ public class Inspector<T> {
         this.inspectedClass = inspectedClass;
     }
 
-    public T createInstance(){
-        try {
-            return inspectedClass.getDeclaredConstructor().newInstance();
-        } catch (InstantiationException | IllegalAccessException |
-                 InvocationTargetException | NoSuchMethodException e) {
-            return null;
-        }
+    public T createInstance() throws NoSuchMethodException, InvocationTargetException, InstantiationException, IllegalAccessException {
+        return this.inspectedClass.getDeclaredConstructor().newInstance();
     }
 
     public void displayInformations(){
