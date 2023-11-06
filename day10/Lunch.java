@@ -1,5 +1,5 @@
-public class Lunch extends Menu<Drink,Sandwich>{
-    public Lunch(Drink drink, Sandwich meal) {
-        super(drink, meal);
+public class Lunch <T extends Drink,U extends Sandwich> extends Menu<T,U>{
+    public Lunch(T drink, U sandwich) {
+        super(drink, sandwich);
     }
 }
