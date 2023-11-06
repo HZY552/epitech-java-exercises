@@ -8,7 +8,7 @@ public abstract class Drink implements Food{
         this.calories = calories;
         this.aCan = aCan;
     }
-    public boolean isaCan() {
+    public boolean isACan() {
         return aCan;
     }
 

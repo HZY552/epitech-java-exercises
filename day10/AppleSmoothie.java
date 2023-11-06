@@ -4,8 +4,8 @@ public class AppleSmoothie extends Drink{
     }
 
     @Override
-    public boolean isaCan() {
-        return super.isaCan();
+    public boolean isACan() {
+        return super.isACan();
     }
 
     @Override
