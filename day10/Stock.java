@@ -5,16 +5,12 @@ public class Stock {
     protected Map<Class<? extends Food>,Integer> stock = new HashMap<>();
 
     Stock(){
-        stock.put(Bread.class,100);
         stock.put(FrenchBaguette.class,100);
         stock.put(SoftBread.class,100);
-        stock.put(Drink.class,100);
         stock.put(AppleSmoothie.class,100);
         stock.put(Coke.class,100);
-        stock.put(Sandwich.class,100);
         stock.put(HamSandwich.class,100);
         stock.put(Panini.class,100);
-        stock.put(Dessert.class,100);
         stock.put(Cookie.class,100);
         stock.put(CheeseCake.class,100);
     }

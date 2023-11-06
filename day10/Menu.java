@@ -1,4 +1,4 @@
-public abstract class Menu <T extends Food,U extends Food>{
+public abstract class Menu <T extends Food,U extends Food> implements Food{
     protected T drink;
     protected U meal;
 
@@ -15,7 +15,13 @@ public abstract class Menu <T extends Food,U extends Food>{
         return meal;
     }
 
+    @Override
     public float getPrice() {
         return 0.9F * (drink.getPrice() + meal.getPrice());
+    }
+
+    @Override
+    public int getCalories(){
+        return drink.getCalories() + meal.getCalories();
     }
 }
