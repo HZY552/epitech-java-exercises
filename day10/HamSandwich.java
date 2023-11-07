@@ -31,9 +31,9 @@ public class HamSandwich extends Sandwich{
         List<String> list = new ArrayList<String>();
         list.add("tomato");
         list.add("salad");
-        list.add("cucumber");
-        list.add("avocado");
         list.add("cheese");
+        list.add("ham");
+        list.add("butter");
 
         return list;
     }
