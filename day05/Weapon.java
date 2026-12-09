@@ -1,0 +1,33 @@
+abstract class Weapon {
+
+    protected String name;
+    protected int apcost;
+    protected int damage;
+    protected boolean melee;
+
+    Weapon(String name,int apcost,int damage,boolean melee){
+        this.name = name;
+        this.apcost = apcost;
+        this.damage = damage;
+        this.melee = melee;
+    }
+
+    public int getApcost() {
+        return apcost;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public int getDamage() {
+        return damage;
+    }
+
+    public boolean isMelee(){
+        return melee;
+    }
+
+    public abstract void attack();
+}
+
