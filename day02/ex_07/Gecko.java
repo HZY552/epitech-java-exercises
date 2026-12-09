@@ -1,0 +1,108 @@
+
+public class Gecko {
+    private static String str = "Hello";
+    private final String name;
+    private int age;
+    private int energy = 100;
+
+    public Gecko(){
+        this.name = "Unknown";
+        this.age = -1;
+    }
+
+    public Gecko(String name_input){
+        this.name = name_input;
+        this.age = -1;
+        System.out.println("Hello " + this.name + "!");
+    }
+
+    public Gecko(String name_input, int age){
+        this.name = name_input;
+        this.age = age;
+    }
+
+    public String getName(){
+        return this.name;
+    }
+
+    public void setAge(int age_input){
+        this.age = age_input;
+    }
+
+    public int getAge(){
+        return this.age;
+    }
+
+    public void status(){
+        switch (this.age){
+            case 0:
+                System.out.println("Unborn Gecko");
+                break;
+            case 1:
+            case 2:
+                System.out.println("Baby Gecko");
+                break;
+            case 3:
+            case 4:
+            case 5:
+            case 6:
+            case 7:
+            case 8:
+            case 9:
+            case 10:
+                System.out.println("Adult Gecko");
+                break;
+            case 11:
+            case 12:
+            case 13:
+                System.out.println("Old Gecko");
+                break;
+            default:
+                System.out.println("Impossible Gecko");
+                break;
+        }
+    }
+
+    public void hello(String user_input){
+        System.out.println("Hello "+user_input+", I'm "+ getName()+"!");
+    }
+    public void hello(int nbr){
+        for (int i = 0; i < nbr ; i++){
+            System.out.println("Hello, I'm "+ getName()+"!");
+        }
+    }
+
+    public void eat(String input_eat){
+        if (input_eat.equals("Meat")){
+            System.out.println("Yummy! \n");
+            if (this.energy < 100){
+                this.energy += 10;
+            }
+        } else if (input_eat.equals("Vegetable")) {
+            System.out.println("Erk! \n");
+            if (this.energy > 0){
+                this.energy -= 10;
+            }
+        }else {
+            System.out.println("I can't eat this! \n");
+        }
+    }
+
+    public void setEnergy(int set_energy){
+        this.energy = set_energy;
+    }
+
+    public int getEnergy(){
+        return this.energy;
+    }
+
+    public void work(){
+        if (this.energy >= 25){
+            this.energy -= 9;
+            System.out.println("I'm working T.T");
+        }else{
+            this.energy += 50;
+            System.out.println("Heyyy I'm too sleepy, better take a nap!");
+        }
+    }
+}
